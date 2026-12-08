@@ -1,1 +1,1 @@
-FROM docker.io/devwak/avsn:v64
+FROM docker.io/devwak/avsn:v65
